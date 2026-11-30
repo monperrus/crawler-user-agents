@@ -8126,10 +8126,11 @@
   {
     "pattern": "MistralAI-User",
     "addition_date": "2026/04/07",
+    "url": "https://docs.mistral.ai/robots",
     "instances": [
       "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)"
     ],
-    "description": "Mistral AI web crawler bot for content indexing",
+    "description": "MistralAI-User is for user actions in Vibe. When users ask Vibe a question, it may visit a web page to help answer and include a link to the source in its response.",
     "tags": [
       "ai-crawler",
       "ai-user-fetch"
