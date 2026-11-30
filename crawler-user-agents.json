@@ -6543,7 +6543,8 @@
     "url": "https://openai.com/bot",
     "description": "ChatGPT user web crawler bot",
     "tags": [
-      "ai-crawler"
+      "ai-crawler",
+      "ai-user-fetch"
     ]
   },
   {
@@ -7402,7 +7403,8 @@
     "url": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers",
     "description": "Meta external fetcher web crawler bot",
     "tags": [
-      "social-preview"
+      "social-preview",
+      "ai-user-fetch"
     ]
   },
   {
@@ -7702,7 +7704,8 @@
     ],
     "description": "Anthropic Claude user web crawler bot",
     "tags": [
-      "ai-crawler"
+      "ai-crawler",
+      "ai-user-fetch"
     ]
   },
   {
@@ -8066,7 +8069,8 @@
     "description": "Perplexity user web crawler bot",
     "tags": [
       "ai-crawler",
-      "search-engine"
+      "search-engine",
+      "ai-user-fetch"
     ]
   },
   {
@@ -8127,7 +8131,8 @@
     ],
     "description": "Mistral AI web crawler bot for content indexing",
     "tags": [
-      "ai-crawler"
+      "ai-crawler",
+      "ai-user-fetch"
     ]
   },
   {
