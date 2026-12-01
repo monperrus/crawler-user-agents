@@ -18718,5 +18718,18 @@
         "directory": "https://cookierocks.com/.well-known/http-message-signatures-directory"
       }
     ]
+  },
+  {
+    "pattern": "Google-GeminiNotebook",
+    "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers#gemini-notebook",
+    "instances": [
+      "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-GeminiNotebook; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-gemininotebook)",
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 (compatible; Google-GeminiNotebook; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-gemininotebook)"
+    ],
+    "addition_date": "2026/12/02",
+    "description": "Google's user-triggered fetcher for Gemini Notebook, which requests the URLs that users add as sources. Google lists Google-NotebookLM as its former user agent, supported until August 2026.",
+    "tags": [
+      "ai-crawler"
+    ]
   }
 ]
