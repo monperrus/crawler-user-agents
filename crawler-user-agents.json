@@ -18724,5 +18724,17 @@
         "directory": "https://cookierocks.com/.well-known/http-message-signatures-directory"
       }
     ]
+  },
+  {
+    "pattern": "Shareaholic",
+    "url": "https://www.shareaholic.com/steve",
+    "instances": [
+      "Mozilla/5.0 (compatible; Shareaholic/1.0; +http://www.shareaholic.com/steve)"
+    ],
+    "addition_date": "2026/12/06",
+    "description": "Shareaholic's crawler (\"Steve Bot\") fetches pages listed in the site's sitemaps to cache titles, thumbnails and excerpts for Shareaholic's content discovery and sharing widgets. Shareaholic documents verification by forward-confirmed reverse DNS ending in shareaholic.com.",
+    "tags": [
+      "social-preview"
+    ]
   }
 ]
