@@ -87,11 +87,12 @@
     ]
   },
   {
-    "pattern": "Feedfetcher-Google",
+    "pattern": "Feedfetcher-Google|FeedFetcher-Google;",
     "addition_date": "2018/06/27",
-    "url": "https://support.google.com/webmasters/answer/178852",
+    "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/feedfetcher",
     "instances": [
-      "Feedfetcher-Google; (+http://www.google.com/feedfetcher.html; 1 subscribers; feed-id=728742641706423)"
+      "Feedfetcher-Google; (+http://www.google.com/feedfetcher.html; 1 subscribers; feed-id=728742641706423)",
+      "FeedFetcher-Google; (+http://www.google.com/feedfetcher.html)"
     ],
     "description": "Google's feed fetcher bot for fetching RSS and Atom feeds for Google services",
     "tags": [
