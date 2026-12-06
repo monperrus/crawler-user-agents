@@ -18724,5 +18724,17 @@
         "directory": "https://cookierocks.com/.well-known/http-message-signatures-directory"
       }
     ]
+  },
+  {
+    "pattern": "Dcard-link-preview-bot",
+    "url": "https://www.dcard.tw/",
+    "instances": [
+      "Mozilla/5.0 (compatible; Dcard-link-preview-bot/2.0; +https://www.dcard.tw/)"
+    ],
+    "addition_date": "2026/12/06",
+    "description": "Link-preview fetcher of Dcard, a Taiwanese social forum. It fetches a page and its Open Graph image when a link is posted. Observed from Google Cloud addresses (34.34.0.0/16 and 2600:1900::/28) without a reverse DNS name.",
+    "tags": [
+      "social-preview"
+    ]
   }
 ]
