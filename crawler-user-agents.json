@@ -18592,6 +18592,18 @@
     ]
   },
   {
+    "pattern": "KeenableBot",
+    "url": "https://keenable.ai/bot",
+    "instances": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; KeenableBot/1.0; +https://keenable.ai/bot)"
+    ],
+    "addition_date": "2026/12/07",
+    "description": "KeenableBot is the crawler of Keenable (keenable.ai), an AI search engine.",
+    "tags": [
+      "ai-crawler"
+    ]
+  },
+  {
     "pattern": "Azure Traffic Manager",
     "url": "https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-monitoring",
     "instances": [
