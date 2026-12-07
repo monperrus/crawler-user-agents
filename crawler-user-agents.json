@@ -18725,5 +18725,18 @@
         "directory": "https://cookierocks.com/.well-known/http-message-signatures-directory"
       }
     ]
+  },
+  {
+    "pattern": "OAI-AdsBot",
+    "url": "https://developers.openai.com/api/docs/bots",
+    "addition_date": "2026/12/03",
+    "instances": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-AdsBot/1.0; +https://openai.com/adsbot"
+    ],
+    "description": "OpenAI's crawler that checks landing pages submitted as ads in ChatGPT.",
+    "tags": [
+      "advertising",
+      "ai-crawler"
+    ]
   }
 ]
