@@ -15,6 +15,7 @@ from jsonschema import validate
 ACCEPTED_TAGS = {
     "search-engine",
     "ai-crawler",
+    "ai-user-fetch",
     "social-preview",
     "seo",
     "monitoring",

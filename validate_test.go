@@ -477,6 +477,7 @@ func contains(list []int, value int) bool {
 var acceptedTags = map[string]bool{
 	"search-engine":      true,
 	"ai-crawler":         true,
+	"ai-user-fetch":      true,
 	"social-preview":     true,
 	"seo":                true,
 	"monitoring":         true,
