@@ -18583,5 +18583,17 @@
     "tags": [
       "monitoring"
     ]
+  },
+  {
+    "pattern": "PageFreezer",
+    "url": "http://pagefreezer.com/pagefreezer-crawler/",
+    "instances": [
+      "PageFreezer (pagefreezer crawler; http://pagefreezer.com/pagefreezer-crawler/; info@pagefreezer.com)"
+    ],
+    "addition_date": "2026/12/09",
+    "description": "Web archiving crawler run by PageFreezer Software Inc. on behalf of customers who contract it to archive their own sites for compliance and eDiscovery; it recrawls a customer domain daily to capture changes.",
+    "tags": [
+      "archiver"
+    ]
   }
 ]
