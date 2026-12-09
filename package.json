@@ -28,6 +28,6 @@
   },
   "homepage": "https://github.com/monperrus/crawler-user-agents#readme",
   "devDependencies": {
-    "pacote": "21.0.4"
+    "pacote": "22.0.2"
   }
 }
