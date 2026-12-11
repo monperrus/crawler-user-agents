@@ -3164,6 +3164,18 @@
     ]
   },
   {
+    "pattern": "Fluxerbot",
+    "addition_date": "2026/11/12",
+    "url": "https://fluxer.app",
+    "instances": [
+      "Mozilla/5.0 (compatible; Fluxerbot/1.0; +https://fluxer.app)"
+    ],
+    "description": "Fluxer web crawler for link previews",
+    "tags": [
+      "social-preview"
+    ]
+  },
+  {
     "pattern": "James BOT",
     "addition_date": "2017/10/12",
     "url": "http://cognitiveseo.com/bot.html",
