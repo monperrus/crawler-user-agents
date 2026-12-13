@@ -11742,6 +11742,19 @@
     ]
   },
   {
+    "pattern": "OAI-AdsBot",
+    "url": "https://developers.openai.com/api/docs/bots",
+    "addition_date": "2026/12/03",
+    "instances": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-AdsBot/1.0; +https://openai.com/adsbot"
+    ],
+    "description": "OpenAI's crawler that checks landing pages submitted as ads in ChatGPT.",
+    "tags": [
+      "advertising",
+      "ai-crawler"
+    ]
+  },
+  {
     "pattern": "OAI-SearchBot",
     "addition_date": "2024/09/24",
     "instances": [
