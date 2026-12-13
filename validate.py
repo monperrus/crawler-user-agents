@@ -61,6 +61,11 @@ JSON_SCHEMA = {
 }
 
 
+def sort_key(entry):
+    """Order of entries in crawler-user-agents.json; format.js sorts by the same key."""
+    return (entry['pattern'].lower(), entry['pattern'])
+
+
 def main():
     with open('crawler-user-agents.json') as f:
         json_data = json.load(f)
@@ -161,6 +166,15 @@ def main():
                                               entry2['pattern'],re.IGNORECASE):
                 raise ValueError('Pattern {!r} is a subset of {!r}'
                                  .format(entry2['pattern'], entry1['pattern']))
+
+    # Entries are sorted case-insensitively by pattern, so that additions land
+    # mid-file instead of all conflicting at the end. Checked last, so that the
+    # other errors are reported first.
+    for previous, entry in zip(json_data, json_data[1:]):
+        if sort_key(previous) > sort_key(entry):
+            raise ValueError('Pattern {!r} must come before {!r} (entries are sorted '
+                             'case-insensitively by pattern; run `node format.js --generate` '
+                             'to sort them)'.format(entry['pattern'], previous['pattern']))
 
     print('Validation passed')
 
