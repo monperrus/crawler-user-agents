@@ -13,6 +13,13 @@ on:
     types: 
       - completed
 
+# One publish at a time: each run computes the next version from the registry, so concurrent
+# runs pick the same one and all but the first fail. Queued, not cancelled; a newer queued run
+# replaces an older one, which is harmless since every run publishes the current master.
+concurrency:
+  group: npm-publish
+  cancel-in-progress: false
+
 jobs:
   npm-publish:
     runs-on: ubuntu-latest
