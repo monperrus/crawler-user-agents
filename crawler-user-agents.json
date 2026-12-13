@@ -8196,6 +8196,18 @@
     ]
   },
   {
+    "pattern": "ibou-search",
+    "url": "https://ibou.com/crawlers.html",
+    "instances": [
+      "Mozilla/5.0 (compatible; ibou-search/2.0; +https://www.ibou.com/crawlers.html)"
+    ],
+    "addition_date": "2026/12/13",
+    "description": "Crawler of Ibou, an independent French web search engine. Respects robots.txt, including Crawl-delay. Successor of IbouBot.",
+    "tags": [
+      "search-engine"
+    ]
+  },
+  {
     "pattern": "IbouBot",
     "url": "https://ibou.io/iboubot.html",
     "instances": [
