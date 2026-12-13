@@ -127,6 +127,7 @@ The pull requests should:
 * specify a discriminant relevant syntactic fragment (for example "totobot" and not "Mozilla/5 totobot v20131212.alpha1")
 * contain the pattern (generic regular expression), the discovery date (year/month/day) and the official url of the robot
 * result in a valid JSON file (don't forget the comma between items)
+* insert the entry at its alphabetical place: entries are sorted case-insensitively by pattern, which CI checks (`node format.js --generate` sorts and formats the file)
 
 Example:
 

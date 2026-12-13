@@ -223,3 +223,18 @@ def test_web_bot_auth_requires_canonical_directory(restore_original_json, direct
 def test_web_bot_auth_rejects_invalid_entries(restore_original_json, verification):
     update_json_file([{'pattern': 'foo', 'instances': [], 'verification': verification}])
     assert_validate_failed()
+
+
+def test_sorted_entries_pass(restore_original_json):
+    # contract: entries sorted case-insensitively by pattern pass
+    update_json_file([{'pattern': 'Abot', 'instances': []},
+                      {'pattern': 'bbot', 'instances': []},
+                      {'pattern': 'Cbot', 'instances': []}])
+    assert_validate_passed()
+
+
+def test_unsorted_entries_fail(restore_original_json):
+    # contract: an entry out of alphabetical order fails
+    update_json_file([{'pattern': 'bbot', 'instances': []},
+                      {'pattern': 'Abot', 'instances': []}])
+    assert_validate_failed()
