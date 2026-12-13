@@ -6346,6 +6346,18 @@
     ]
   },
   {
+    "pattern": "Fluxerbot",
+    "addition_date": "2026/11/12",
+    "url": "https://fluxer.app",
+    "instances": [
+      "Mozilla/5.0 (compatible; Fluxerbot/1.0; +https://fluxer.app)"
+    ],
+    "description": "Fluxer web crawler for link previews",
+    "tags": [
+      "social-preview"
+    ]
+  },
+  {
     "pattern": "Flyriverbot",
     "url": "https://flyriver.com/crawler",
     "instances": [
