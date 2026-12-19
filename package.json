@@ -26,8 +26,5 @@
   "bugs": {
     "url": "https://github.com/monperrus/crawler-user-agents/issues"
   },
-  "homepage": "https://github.com/monperrus/crawler-user-agents#readme",
-  "devDependencies": {
-    "pacote": "22.0.2"
-  }
+  "homepage": "https://github.com/monperrus/crawler-user-agents#readme"
 }

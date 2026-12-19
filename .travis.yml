@@ -4,7 +4,6 @@ python: 3.11.0
 
 install: 
 - pip3 install -r requirements.txt
-- npm clean-install
 
 script:
 - set -e
@@ -12,5 +11,6 @@ script:
 - python3 validate.py  
 - php validate.php
 - git checkout .
-- npm version `node -e 'pacote=require("pacote");pacote.manifest("crawler-user-agents").then(pkgJson => { console.log(pkgJson.version); });'`
+- latest_version=$(npm view crawler-user-agents@latest version)
+- npm version "$latest_version"
 - npm version patch
