@@ -10605,6 +10605,19 @@
     ]
   },
   {
+    "pattern": "MistralAI-Index",
+    "addition_date": "2026/12/21",
+    "url": "https://docs.mistral.ai/robots",
+    "instances": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Index/1.0; +https://docs.mistral.ai/robots)"
+    ],
+    "description": "MistralAI-Index crawls the web to build the index for Mistral search, which helps answer questions in Vibe. Mistral says this content is not used to train its generative AI models.",
+    "tags": [
+      "ai-crawler",
+      "search-engine"
+    ]
+  },
+  {
     "pattern": "MistralAI-User",
     "addition_date": "2026/04/07",
     "url": "https://docs.mistral.ai/robots",
