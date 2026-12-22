@@ -12440,6 +12440,21 @@
     ]
   },
   {
+    "pattern": "Parsebot\\/",
+    "addition_date": "2026/12/22",
+    "url": "https://parseapi.com/bot",
+    "instances": [
+      "Parsebot/1.0 (+https://parseapi.com/bot; hello@parseapi.com)"
+    ],
+    "description": "Parsebot is ParseAPI’s web crawler. It identifies website technologies and helps keep ParseAPI’s data up to date.",
+    "verification": [
+      {
+        "type": "web-bot-auth",
+        "directory": "https://parseapi.com/.well-known/http-message-signatures-directory"
+      }
+    ]
+  },
+  {
     "pattern": "ParselySharesBot",
     "url": "https://docs.parse.ly/",
     "instances": [
