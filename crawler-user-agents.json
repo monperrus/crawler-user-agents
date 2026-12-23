@@ -6756,6 +6756,18 @@
     ]
   },
   {
+    "pattern": "GeordyBot\\/",
+    "addition_date": "2026/12/23",
+    "url": "https://geordy.ai/bot",
+    "instances": [
+      "GeordyBot/1.0 (+https://geordy.ai/bot)"
+    ],
+    "description": "Geordy's crawler; fetches pages of sites its customers added, to build AI-readable copies of them; obeys robots.txt",
+    "tags": [
+      "seo"
+    ]
+  },
+  {
     "pattern": "getthit\\.com",
     "url": "https://www.getthit.com/bot",
     "instances": [
