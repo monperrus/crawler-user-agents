@@ -14763,6 +14763,25 @@
     ]
   },
   {
+    "pattern": "site-monitor(-scan)?\\/",
+    "addition_date": "2026/12/22",
+    "url": "https://sitesinthewoods.com/scanner",
+    "instances": [
+      "site-monitor/1.0 (+https://sitesinthewoods.com/scanner#monitor)",
+      "site-monitor-scan/1.0 (+https://sitesinthewoods.com/scanner)"
+    ],
+    "description": "Website monitor and API scanner run by Sites in the Woods",
+    "tags": [
+      "monitoring"
+    ],
+    "verification": [
+      {
+        "type": "web-bot-auth",
+        "directory": "https://sitesinthewoods.com/.well-known/http-message-signatures-directory"
+      }
+    ]
+  },
+  {
     "pattern": "Site24x7",
     "url": "https://www.site24x7.com/",
     "instances": [
