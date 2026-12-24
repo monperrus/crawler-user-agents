@@ -9639,6 +9639,18 @@
     ]
   },
   {
+    "pattern": "Linkup-User",
+    "url": "https://www.linkup.so/bot",
+    "instances": [
+      "Linkup-User/1.0 (+https://www.linkup.so/bot; bot@linkup.so)"
+    ],
+    "addition_date": "2026/12/24",
+    "description": "Linkup's on-demand fetcher, used when an application asks for the content of a URL",
+    "tags": [
+      "ai-crawler"
+    ]
+  },
+  {
     "pattern": "LinkupBot",
     "url": "https://linkup.so/bot",
     "instances": [
