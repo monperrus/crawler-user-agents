@@ -8485,6 +8485,18 @@
     ]
   },
   {
+    "pattern": "Inline-Check\\/",
+    "addition_date": "2026/12/28",
+    "url": "https://useinline.app/docs/checks",
+    "instances": [
+      "Inline-Check/1.0 (+https://useinline.app/docs/checks)"
+    ],
+    "description": "Health checks of customers' own sites, for the Inline virtual waiting room",
+    "tags": [
+      "monitoring"
+    ]
+  },
+  {
     "pattern": "Innguma\\/",
     "url": "https://factory.innguma.com/fetcher/",
     "instances": [
