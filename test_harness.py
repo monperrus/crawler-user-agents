@@ -34,6 +34,12 @@ def test_case_insensitive():
     assert is_crawler("test googlebot/2.0 test", case_sensitive=False) is True
 
 
+def test_case_insensitive_matches_all_instances():
+    instances = [ua for entry in CRAWLER_USER_AGENTS_DATA for ua in entry["instances"]]
+    missed = [ua for ua in instances if not is_crawler(ua, case_sensitive=False)]
+    assert missed == []
+
+
 def test_matching_crawlers_match_case_sensitive():
     result = matching_crawlers("test Googlebot/2.0 test")
     assert isinstance(result, list)

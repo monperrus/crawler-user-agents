@@ -7,6 +7,11 @@ from pathlib import Path
 CHUNK_SIZE = 25
 
 
+def _lower_pattern(pattern):
+    # Escapes keep their case: \S and \s mean different things.
+    return re.sub(r"\\.|[^\\]+", lambda m: m[0] if m[0].startswith("\\") else m[0].lower(), pattern)
+
+
 class CrawlerPatterns:
     def __init__(self):
         pass
@@ -32,7 +37,7 @@ class CrawlerPatterns:
 
     @cached_property
     def _chunks_case_insensitive(self):
-        patterns = [i["pattern"].lower() for i in CRAWLER_USER_AGENTS_DATA]
+        patterns = [_lower_pattern(i["pattern"]) for i in CRAWLER_USER_AGENTS_DATA]
         return [
             re.compile("|".join(patterns[i:i + CHUNK_SIZE]))
             for i in range(0, len(patterns), CHUNK_SIZE)
