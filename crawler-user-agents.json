@@ -6360,9 +6360,11 @@
   {
     "pattern": "Fluxerbot",
     "addition_date": "2026/11/12",
-    "url": "https://fluxer.app",
+    "url": "https://fluxer.com",
     "instances": [
-      "Mozilla/5.0 (compatible; Fluxerbot/1.0; +https://fluxer.app)"
+      "Mozilla/5.0 (compatible; Fluxerbot/1.0)",
+      "Mozilla/5.0 (compatible; Fluxerbot/1.0; +https://fluxer.app)",
+      "Mozilla/5.0 (compatible; Fluxerbot/1.0; +https://fluxer.com)"
     ],
     "description": "Fluxer web crawler for link previews",
     "tags": [
