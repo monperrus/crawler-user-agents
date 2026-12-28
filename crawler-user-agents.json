@@ -11044,6 +11044,18 @@
     ]
   },
   {
+    "pattern": "Muse-PersonalAgent",
+    "url": "https://muse.ai/poppy/agent.json",
+    "instances": [
+      "Muse-PersonalAgent/0.3"
+    ],
+    "addition_date": "2026/12/16",
+    "description": "Muse personal agent that interacts with websites on behalf of a user through the Personal Agent Protocol (Poppy).",
+    "tags": [
+      "ai-user-fetch"
+    ]
+  },
+  {
     "pattern": "MxToolbox",
     "url": "https://datadome.co/bots/mxtoolbox-bot/",
     "instances": [
