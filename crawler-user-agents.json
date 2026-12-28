@@ -10656,6 +10656,18 @@
     ]
   },
   {
+    "pattern": "MistralAI-Training",
+    "addition_date": "2026/12/28",
+    "url": "https://docs.mistral.ai/robots",
+    "instances": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Training/1.0; +https://docs.mistral.ai/robots)"
+    ],
+    "description": "Mistral crawler that collects web content for generative AI training datasets.",
+    "tags": [
+      "ai-crawler"
+    ]
+  },
+  {
     "pattern": "MistralAI-User",
     "addition_date": "2026/04/07",
     "url": "https://docs.mistral.ai/robots",
