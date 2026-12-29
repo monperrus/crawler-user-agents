@@ -1214,7 +1214,8 @@
     "addition_date": "2026/04/26",
     "description": "Amazon AI assistant for Alexa queries",
     "tags": [
-      "ai-crawler"
+      "ai-crawler",
+      "ai-user-fetch"
     ]
   },
   {
@@ -7140,7 +7141,8 @@
     "addition_date": "2026/12/02",
     "description": "Google's user-triggered fetcher for Gemini Notebook, which requests the URLs that users add as sources. Google lists Google-NotebookLM as its former user agent, supported until August 2026.",
     "tags": [
-      "ai-crawler"
+      "ai-crawler",
+      "ai-user-fetch"
     ]
   },
   {
@@ -7164,7 +7166,8 @@
     "addition_date": "2026/04/26",
     "description": "Google's AI research and note-taking assistant",
     "tags": [
-      "ai-crawler"
+      "ai-crawler",
+      "ai-user-fetch"
     ]
   },
   {
@@ -8742,7 +8745,8 @@
     ],
     "description": "IsonAI-User fetches a web page when a person using the IsonAI assistant asks about it. It does not crawl automatically and is not used to build a search index.",
     "tags": [
-      "ai-crawler"
+      "ai-crawler",
+      "ai-user-fetch"
     ],
     "verification": [
       {
