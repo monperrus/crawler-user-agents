@@ -9765,6 +9765,21 @@
     ]
   },
   {
+    "pattern": "LocalindexBot",
+    "addition_date": "2026/12/29",
+    "url": "https://eu.localindex.cloud/bot",
+    "instances": [
+      "LocalindexBot/1.0 (+https://eu.localindex.cloud/bot)",
+      "LocalindexBot/1.0 (+https://sk.localindex.cloud/bot)"
+    ],
+    "verification": [
+      {
+        "type": "web-bot-auth",
+        "directory": "https://eu.localindex.cloud/.well-known/http-message-signatures-directory"
+      }
+    ]
+  },
+  {
     "pattern": "LogicMonitor",
     "url": "https://www.logicmonitor.com/support/about-logicmonitor/overview/logicmonitor-public-ip-addresses-dns-names",
     "instances": [
