@@ -3347,6 +3347,19 @@
     ]
   },
   {
+    "pattern": "Claude-Agent",
+    "url": "https://support.claude.com/en/articles/18234133",
+    "instances": [
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-Agent/1.0) Chrome/154.0.0.0 Safari/537.36"
+    ],
+    "addition_date": "2026/12/28",
+    "description": "Anthropic-hosted browser that completes website tasks at a user's direction.",
+    "tags": [
+      "ai-user-fetch",
+      "browser-automation"
+    ]
+  },
+  {
     "pattern": "Claude-SearchBot",
     "addition_date": "2026/04/07",
     "url": "https://useragents.io/uas/mozilla-5-0-applewebkit-537-36-khtml-like-gecko-compatible-claudebot-1-0-supportanthropic-com_954fa13a8e1e46d8267fb56e2d48100e",
