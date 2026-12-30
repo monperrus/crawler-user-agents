@@ -26,6 +26,11 @@ def test_android_instagram_build_fingerprint_is_not_crawler():
     assert is_crawler(user_agent) is False
 
 
+def test_sogou_mobile_browser_is_not_crawler():
+    user_agent = "Mozilla/5.0 (Linux; Android 6.0.1; OPPO R9s Plus Build/MMB29M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/68.0.3440.106 Mobile Safari/537.36 AWP/2.0 SogouMSE,SogouMobileBrowser/5.28.7"
+    assert is_crawler(user_agent) is False
+
+
 def test_case_sensitive():
     assert is_crawler("test googlebot/2.0 test") is False
 
