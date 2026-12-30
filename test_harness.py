@@ -14,6 +14,11 @@ def test_nomatch():
     assert is_crawler("!!!!!!!!!!!!") is False
 
 
+def test_htc_butterfly_phone_is_not_crawler():
+    user_agent = "Mozilla/5.0 (Linux; Android 6.0.1; HTC Butterfly 2 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.85 Mobile Safari/537.36"
+    assert is_crawler(user_agent) is False
+
+
 def test_ottabot_is_crawler():
     user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 (Ottabot/0.1.0)"
     assert is_crawler(user_agent) is True
