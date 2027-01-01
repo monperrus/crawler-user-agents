@@ -2757,7 +2757,7 @@
     ]
   },
   {
-    "pattern": "Butterfly",
+    "pattern": "Butterfly\\/",
     "url": "http://labs.topsy.com/butterfly/",
     "instances": [
       "Mozilla/5.0 (compatible; Butterfly/1.0; +http://labs.topsy.com/butterfly/) Gecko/2009032608 Firefox/3.0.8"
